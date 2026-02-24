@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>My Orders</h2>
+
+<table class="table table-bordered">
+<tr>
+    <th>Crop ID</th>
+    <th>Quantity</th>
+    <th>Total Price</th>
+    <th>Status</th>
+</tr>
+
+{% for order in orders %}
+<tr>
+    <td>{{ order.crop_id }}</td>
+    <td>{{ order.quantity }}</td>
+    <td>₹ {{ order.total_price }}</td>
+    <td>{{ order.status }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+{% endblock %}
